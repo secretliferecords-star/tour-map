@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_839f0b08d321230eddfec4d2892fd41e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_839f0b08d321230eddfec4d2892fd41e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_839f0b08d321230eddfec4d2892fd41e = L.map(
+                "map_839f0b08d321230eddfec4d2892fd41e",
+                {
+                    center: [50.0, 5.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e77f4dfe56deae88a3b2690b11dbc78d = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var marker_04644a8e22645ed1fafdc0b804b947a3 = L.marker(
+                [51.4654, -0.1154],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_4d0a21bbe7ddf4f4788d85a448755dcc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_04644a8e22645ed1fafdc0b804b947a3.setIcon(icon_4d0a21bbe7ddf4f4788d85a448755dcc);
+        
+    
+        var popup_353386d8e38109745f9b6b2f59ebded2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_13dbefe5e3db26008bb39a11e1e21442 = $(`<div id="html_13dbefe5e3db26008bb39a11e1e21442" style="width: 100.0%; height: 100.0%;">Londres - Windmill Brixton</div>`)[0];
+            popup_353386d8e38109745f9b6b2f59ebded2.setContent(html_13dbefe5e3db26008bb39a11e1e21442);
+        
+
+        marker_04644a8e22645ed1fafdc0b804b947a3.bindPopup(popup_353386d8e38109745f9b6b2f59ebded2)
+        ;
+
+        
+    
+    
+            var marker_0103f4b4513fba5985e620984c463b26 = L.marker(
+                [51.5452, -0.0471],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_f6cc5a763366e977bf96b4539a6f70cb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_0103f4b4513fba5985e620984c463b26.setIcon(icon_f6cc5a763366e977bf96b4539a6f70cb);
+        
+    
+        var popup_e028973acdd54546d3d400ec2efc75e6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_29de45b29702e792eb448ac871710d0b = $(`<div id="html_29de45b29702e792eb448ac871710d0b" style="width: 100.0%; height: 100.0%;">Londres - Moth Club</div>`)[0];
+            popup_e028973acdd54546d3d400ec2efc75e6.setContent(html_29de45b29702e792eb448ac871710d0b);
+        
+
+        marker_0103f4b4513fba5985e620984c463b26.bindPopup(popup_e028973acdd54546d3d400ec2efc75e6)
+        ;
+
+        
+    
+    
+            var marker_a57b6ac2bcc543bb474df4bc25c9ec9d = L.marker(
+                [51.5472, -0.0485],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_5ea1ce2e2b85880a3ac22c1aa01145a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a57b6ac2bcc543bb474df4bc25c9ec9d.setIcon(icon_5ea1ce2e2b85880a3ac22c1aa01145a9);
+        
+    
+        var popup_7fdd2b6e31f91dc4449a5a17f70a9197 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3aa1809d677cb97590ba0b1332a7bfd1 = $(`<div id="html_3aa1809d677cb97590ba0b1332a7bfd1" style="width: 100.0%; height: 100.0%;">Londres - Chats Palace</div>`)[0];
+            popup_7fdd2b6e31f91dc4449a5a17f70a9197.setContent(html_3aa1809d677cb97590ba0b1332a7bfd1);
+        
+
+        marker_a57b6ac2bcc543bb474df4bc25c9ec9d.bindPopup(popup_7fdd2b6e31f91dc4449a5a17f70a9197)
+        ;
+
+        
+    
+    
+            var marker_424e8e09d9f319ffda662841b510c92a = L.marker(
+                [51.4552, -2.5963],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_8ed5483173dddf4b620e9d14fb0f32f4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_424e8e09d9f319ffda662841b510c92a.setIcon(icon_8ed5483173dddf4b620e9d14fb0f32f4);
+        
+    
+        var popup_9fe82ed9ed2599b1e6fa703466582432 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_56c9eabace8add281c32d122d5f8efa6 = $(`<div id="html_56c9eabace8add281c32d122d5f8efa6" style="width: 100.0%; height: 100.0%;">Bristol - Strange Brew</div>`)[0];
+            popup_9fe82ed9ed2599b1e6fa703466582432.setContent(html_56c9eabace8add281c32d122d5f8efa6);
+        
+
+        marker_424e8e09d9f319ffda662841b510c92a.bindPopup(popup_9fe82ed9ed2599b1e6fa703466582432)
+        ;
+
+        
+    
+    
+            var marker_3bdffbb4549c7cb613f70582e7b8950c = L.marker(
+                [51.4492, -2.585],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_80cb9cbaff7b80201a39b728577356c1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3bdffbb4549c7cb613f70582e7b8950c.setIcon(icon_80cb9cbaff7b80201a39b728577356c1);
+        
+    
+        var popup_652d2c2e43b2efedfa9f78e3ad778db8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a90f635dbe6a8ab7ddec893b08f82f47 = $(`<div id="html_a90f635dbe6a8ab7ddec893b08f82f47" style="width: 100.0%; height: 100.0%;">Bristol - Loco Klub</div>`)[0];
+            popup_652d2c2e43b2efedfa9f78e3ad778db8.setContent(html_a90f635dbe6a8ab7ddec893b08f82f47);
+        
+
+        marker_3bdffbb4549c7cb613f70582e7b8950c.bindPopup(popup_652d2c2e43b2efedfa9f78e3ad778db8)
+        ;
+
+        
+    
+    
+            var marker_e13c630a1740fbd319ed31fd6b6ad07e = L.marker(
+                [50.8225, -0.1372],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_93d4c30a1c13e4141c30aea7fa085845 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e13c630a1740fbd319ed31fd6b6ad07e.setIcon(icon_93d4c30a1c13e4141c30aea7fa085845);
+        
+    
+        var popup_3bdfa2f4aff04f616ea5d31478be0f76 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2922fb90475da5cc5feafd6a35a471a9 = $(`<div id="html_2922fb90475da5cc5feafd6a35a471a9" style="width: 100.0%; height: 100.0%;">Brighton - Dust</div>`)[0];
+            popup_3bdfa2f4aff04f616ea5d31478be0f76.setContent(html_2922fb90475da5cc5feafd6a35a471a9);
+        
+
+        marker_e13c630a1740fbd319ed31fd6b6ad07e.bindPopup(popup_3bdfa2f4aff04f616ea5d31478be0f76)
+        ;
+
+        
+    
+    
+            var marker_6d502f576d4ddc803dbd498c00a510df = L.marker(
+                [51.3813, 1.3862],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_2445cedf6d817c8856c380e5dae69a71 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_6d502f576d4ddc803dbd498c00a510df.setIcon(icon_2445cedf6d817c8856c380e5dae69a71);
+        
+    
+        var popup_7714912f887b5e3f9b94f4c762a68219 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c8355db444d84020c7b5204ac3b7c3a6 = $(`<div id="html_c8355db444d84020c7b5204ac3b7c3a6" style="width: 100.0%; height: 100.0%;">Margate - Where Else</div>`)[0];
+            popup_7714912f887b5e3f9b94f4c762a68219.setContent(html_c8355db444d84020c7b5204ac3b7c3a6);
+        
+
+        marker_6d502f576d4ddc803dbd498c00a510df.bindPopup(popup_7714912f887b5e3f9b94f4c762a68219)
+        ;
+
+        
+    
+    
+            var marker_b652f570ddefb151b3a5966b3f89070c = L.marker(
+                [53.7997, -1.5456],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_7d90f6ef498ced32ba48955cfc3e4619 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b652f570ddefb151b3a5966b3f89070c.setIcon(icon_7d90f6ef498ced32ba48955cfc3e4619);
+        
+    
+        var popup_5a814cb1aeec017106f9b4732532490d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3f2f9f3cb513a41537c370d4c3e8b706 = $(`<div id="html_3f2f9f3cb513a41537c370d4c3e8b706" style="width: 100.0%; height: 100.0%;">Leeds - Headrow House</div>`)[0];
+            popup_5a814cb1aeec017106f9b4732532490d.setContent(html_3f2f9f3cb513a41537c370d4c3e8b706);
+        
+
+        marker_b652f570ddefb151b3a5966b3f89070c.bindPopup(popup_5a814cb1aeec017106f9b4732532490d)
+        ;
+
+        
+    
+    
+            var marker_58ce00eb9ce371a9443a948b6f97d3a4 = L.marker(
+                [53.487, -2.2756],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_843763482443b1ebea2999b8d56c955e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_58ce00eb9ce371a9443a948b6f97d3a4.setIcon(icon_843763482443b1ebea2999b8d56c955e);
+        
+    
+        var popup_37b74809df6cce2e0fcfed71726589e7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_17034ba9715ed2b78528bcdde694a5d9 = $(`<div id="html_17034ba9715ed2b78528bcdde694a5d9" style="width: 100.0%; height: 100.0%;">Manchester - The White Hotel</div>`)[0];
+            popup_37b74809df6cce2e0fcfed71726589e7.setContent(html_17034ba9715ed2b78528bcdde694a5d9);
+        
+
+        marker_58ce00eb9ce371a9443a948b6f97d3a4.bindPopup(popup_37b74809df6cce2e0fcfed71726589e7)
+        ;
+
+        
+    
+    
+            var marker_b00097f192b8d03d5bcb64e26c354cd6 = L.marker(
+                [52.4418, -1.9284],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_8137b214e083ef4662910e0bbe9301d5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b00097f192b8d03d5bcb64e26c354cd6.setIcon(icon_8137b214e083ef4662910e0bbe9301d5);
+        
+    
+        var popup_1781d5f7b8e95e76572b5d6b4c21f584 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6aa63da9d6812dc0bdf15946f6903118 = $(`<div id="html_6aa63da9d6812dc0bdf15946f6903118" style="width: 100.0%; height: 100.0%;">Birmingham - Hare & Hounds</div>`)[0];
+            popup_1781d5f7b8e95e76572b5d6b4c21f584.setContent(html_6aa63da9d6812dc0bdf15946f6903118);
+        
+
+        marker_b00097f192b8d03d5bcb64e26c354cd6.bindPopup(popup_1781d5f7b8e95e76572b5d6b4c21f584)
+        ;
+
+        
+    
+    
+            var marker_abd92f40b8e1ed3a415d486af33430e7 = L.marker(
+                [55.9496, -3.191],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_a0485b97a2244b6f4def3264658e5669 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_abd92f40b8e1ed3a415d486af33430e7.setIcon(icon_a0485b97a2244b6f4def3264658e5669);
+        
+    
+        var popup_284ed9c53b080424fc0df82d83b8e7f4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_35ca724ebe713dd6fb9da24b2ee860a8 = $(`<div id="html_35ca724ebe713dd6fb9da24b2ee860a8" style="width: 100.0%; height: 100.0%;">Edinburgh - Sneaky Pete's</div>`)[0];
+            popup_284ed9c53b080424fc0df82d83b8e7f4.setContent(html_35ca724ebe713dd6fb9da24b2ee860a8);
+        
+
+        marker_abd92f40b8e1ed3a415d486af33430e7.bindPopup(popup_284ed9c53b080424fc0df82d83b8e7f4)
+        ;
+
+        
+    
+    
+            var marker_bf56ce0963f61b678c9ac17663e8b0bf = L.marker(
+                [52.3676, 4.9041],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_d6ab1895e9e770204ea7d4090fda96fb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_bf56ce0963f61b678c9ac17663e8b0bf.setIcon(icon_d6ab1895e9e770204ea7d4090fda96fb);
+        
+    
+        var popup_718c6bb4dd940d24b2df3a3489d3a016 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dd5749e69b197ffbb05127b0007c3494 = $(`<div id="html_dd5749e69b197ffbb05127b0007c3494" style="width: 100.0%; height: 100.0%;">Amsterdam - GDL525</div>`)[0];
+            popup_718c6bb4dd940d24b2df3a3489d3a016.setContent(html_dd5749e69b197ffbb05127b0007c3494);
+        
+
+        marker_bf56ce0963f61b678c9ac17663e8b0bf.bindPopup(popup_718c6bb4dd940d24b2df3a3489d3a016)
+        ;
+
+        
+    
+    
+            var marker_83906109b0044e6ca8659b0ff8b72cfd = L.marker(
+                [52.525, 13.4125],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_905ca61b35bcbec310d3a75c1c1be360 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_83906109b0044e6ca8659b0ff8b72cfd.setIcon(icon_905ca61b35bcbec310d3a75c1c1be360);
+        
+    
+        var popup_e757af23c80d7d57864603fad2c64c79 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cfc8b3988ca65c16711697d9dfbe4a7e = $(`<div id="html_cfc8b3988ca65c16711697d9dfbe4a7e" style="width: 100.0%; height: 100.0%;">Berlin - Volksbühne</div>`)[0];
+            popup_e757af23c80d7d57864603fad2c64c79.setContent(html_cfc8b3988ca65c16711697d9dfbe4a7e);
+        
+
+        marker_83906109b0044e6ca8659b0ff8b72cfd.bindPopup(popup_e757af23c80d7d57864603fad2c64c79)
+        ;
+
+        
+    
+    
+            var marker_8d1f79d79693667ae01be90d3c435f88 = L.marker(
+                [52.52, 13.405],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_2aa63239ae173d121909434b3ecd26c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8d1f79d79693667ae01be90d3c435f88.setIcon(icon_2aa63239ae173d121909434b3ecd26c2);
+        
+    
+        var popup_f4bfaebd3db42671ca3f8661ee2ccf22 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0bffa8dbb49dcb05f6bca7520372ba49 = $(`<div id="html_0bffa8dbb49dcb05f6bca7520372ba49" style="width: 100.0%; height: 100.0%;">Berlin - Honky Donk (collectif)</div>`)[0];
+            popup_f4bfaebd3db42671ca3f8661ee2ccf22.setContent(html_0bffa8dbb49dcb05f6bca7520372ba49);
+        
+
+        marker_8d1f79d79693667ae01be90d3c435f88.bindPopup(popup_f4bfaebd3db42671ca3f8661ee2ccf22)
+        ;
+
+        
+    
+    
+            var marker_92977cb53ee7dfcf3a906af039c9b1d7 = L.marker(
+                [51.3397, 12.3731],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_fb2cf0743b366a2f894de947d248ad6c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_92977cb53ee7dfcf3a906af039c9b1d7.setIcon(icon_fb2cf0743b366a2f894de947d248ad6c);
+        
+    
+        var popup_a056c2791df8ea2791f624b864034ab7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c2fb9f9b08b08614fbf9e6591941d782 = $(`<div id="html_c2fb9f9b08b08614fbf9e6591941d782" style="width: 100.0%; height: 100.0%;">Leipzig - Pracht</div>`)[0];
+            popup_a056c2791df8ea2791f624b864034ab7.setContent(html_c2fb9f9b08b08614fbf9e6591941d782);
+        
+
+        marker_92977cb53ee7dfcf3a906af039c9b1d7.bindPopup(popup_a056c2791df8ea2791f624b864034ab7)
+        ;
+
+        
+    
+    
+            var marker_edfaf28b7957ab3717c57f3fe16ec42a = L.marker(
+                [47.3769, 8.5417],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_aa43a0f05b92ca58e3f60a8d10accd2d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_edfaf28b7957ab3717c57f3fe16ec42a.setIcon(icon_aa43a0f05b92ca58e3f60a8d10accd2d);
+        
+    
+        var popup_6208934e0e0c87d6745b7843ce7d4cc9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5c6f704b514d5210526e895c3d67d98c = $(`<div id="html_5c6f704b514d5210526e895c3d67d98c" style="width: 100.0%; height: 100.0%;">Zurich - BOSCHbar</div>`)[0];
+            popup_6208934e0e0c87d6745b7843ce7d4cc9.setContent(html_5c6f704b514d5210526e895c3d67d98c);
+        
+
+        marker_edfaf28b7957ab3717c57f3fe16ec42a.bindPopup(popup_6208934e0e0c87d6745b7843ce7d4cc9)
+        ;
+
+        
+    
+    
+            var marker_df146c8c55470de2aae65ce502d49d17 = L.marker(
+                [38.7169, -9.139],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_0656dd9af33fe50af5b1e29c7b0e5f49 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_df146c8c55470de2aae65ce502d49d17.setIcon(icon_0656dd9af33fe50af5b1e29c7b0e5f49);
+        
+    
+        var popup_eab8846f0325534c4534f0e8cede1c19 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0aa3492407a9ee9a32c61fafa45321b7 = $(`<div id="html_0aa3492407a9ee9a32c61fafa45321b7" style="width: 100.0%; height: 100.0%;">Lisbonne - ZDB</div>`)[0];
+            popup_eab8846f0325534c4534f0e8cede1c19.setContent(html_0aa3492407a9ee9a32c61fafa45321b7);
+        
+
+        marker_df146c8c55470de2aae65ce502d49d17.bindPopup(popup_eab8846f0325534c4534f0e8cede1c19)
+        ;
+
+        
+    
+    
+            var marker_3176e4113f1303b74fa2aae355f4110d = L.marker(
+                [41.374, 2.1287],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_1efac97e47051f3ca2731d1202d853f7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3176e4113f1303b74fa2aae355f4110d.setIcon(icon_1efac97e47051f3ca2731d1202d853f7);
+        
+    
+        var popup_bcbad5b8f18474a90368b113491f4add = L.popup({"maxWidth": "100%"});
+
+        
+            var html_485f4e907e46f078a0e7f10beb51279c = $(`<div id="html_485f4e907e46f078a0e7f10beb51279c" style="width: 100.0%; height: 100.0%;">Barcelone - El Pumarejo</div>`)[0];
+            popup_bcbad5b8f18474a90368b113491f4add.setContent(html_485f4e907e46f078a0e7f10beb51279c);
+        
+
+        marker_3176e4113f1303b74fa2aae355f4110d.bindPopup(popup_bcbad5b8f18474a90368b113491f4add)
+        ;
+
+        
+    
+    
+            var marker_98861839018092cc89c2d1384c15e894 = L.marker(
+                [41.3851, 2.1734],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_b61db3cfc7c038e63512b49667bfb12d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_98861839018092cc89c2d1384c15e894.setIcon(icon_b61db3cfc7c038e63512b49667bfb12d);
+        
+    
+        var popup_434e75221441efcb50ca21dcb094125b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1be4c9473e077595ebdcaaa5f3559cd9 = $(`<div id="html_1be4c9473e077595ebdcaaa5f3559cd9" style="width: 100.0%; height: 100.0%;">Barcelone - Mostra</div>`)[0];
+            popup_434e75221441efcb50ca21dcb094125b.setContent(html_1be4c9473e077595ebdcaaa5f3559cd9);
+        
+
+        marker_98861839018092cc89c2d1384c15e894.bindPopup(popup_434e75221441efcb50ca21dcb094125b)
+        ;
+
+        
+    
+    
+            var marker_8aca8a46817f6bfa2a2d0a881ddc2215 = L.marker(
+                [41.3902, 2.154],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_67af48cfa5e898a8fcb0bd6c2d2457ca = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8aca8a46817f6bfa2a2d0a881ddc2215.setIcon(icon_67af48cfa5e898a8fcb0bd6c2d2457ca);
+        
+    
+        var popup_898cfe6c9e4f3e9891682bfccd757a74 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9a4be75e280df4346653b442d3e26ca2 = $(`<div id="html_9a4be75e280df4346653b442d3e26ca2" style="width: 100.0%; height: 100.0%;">Barcelone - HiedraH Club de Baile</div>`)[0];
+            popup_898cfe6c9e4f3e9891682bfccd757a74.setContent(html_9a4be75e280df4346653b442d3e26ca2);
+        
+
+        marker_8aca8a46817f6bfa2a2d0a881ddc2215.bindPopup(popup_898cfe6c9e4f3e9891682bfccd757a74)
+        ;
+
+        
+    
+    
+            var marker_51aea929ee9d5031c2c239c20a0ce0e5 = L.marker(
+                [50.8467, 4.3499],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_8a16b4bc65625c7026a6c079c3c419c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_51aea929ee9d5031c2c239c20a0ce0e5.setIcon(icon_8a16b4bc65625c7026a6c079c3c419c2);
+        
+    
+        var popup_859f639300f8a20da6ae897365184403 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4cf81e9dafe2c76572390f502a19266f = $(`<div id="html_4cf81e9dafe2c76572390f502a19266f" style="width: 100.0%; height: 100.0%;">Bruxelles - Brasserie iLLeGaaL</div>`)[0];
+            popup_859f639300f8a20da6ae897365184403.setContent(html_4cf81e9dafe2c76572390f502a19266f);
+        
+
+        marker_51aea929ee9d5031c2c239c20a0ce0e5.bindPopup(popup_859f639300f8a20da6ae897365184403)
+        ;
+
+        
+    
+    
+            var marker_3bd97677c53a5c2d8c4768365b1a3891 = L.marker(
+                [50.8503, 4.3517],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_b8cbc52017c9e06de975882958f0fd81 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3bd97677c53a5c2d8c4768365b1a3891.setIcon(icon_b8cbc52017c9e06de975882958f0fd81);
+        
+    
+        var popup_9dd8347b02920ac300f20f18e0d54e95 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9a6634edfd27cb0cfe86b449e732e16c = $(`<div id="html_9a6634edfd27cb0cfe86b449e732e16c" style="width: 100.0%; height: 100.0%;">Bruxelles - HE4RTBROKEN (collectif)</div>`)[0];
+            popup_9dd8347b02920ac300f20f18e0d54e95.setContent(html_9a6634edfd27cb0cfe86b449e732e16c);
+        
+
+        marker_3bd97677c53a5c2d8c4768365b1a3891.bindPopup(popup_9dd8347b02920ac300f20f18e0d54e95)
+        ;
+
+        
+    
+    
+            var marker_36e29c31e4e2c2610975e6111ae8939a = L.marker(
+                [50.0755, 14.4378],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_96ad205d9851b66833dc5945f044e72b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_36e29c31e4e2c2610975e6111ae8939a.setIcon(icon_96ad205d9851b66833dc5945f044e72b);
+        
+    
+        var popup_50d5dc91a057cf1515ab3ae3e3336af0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_42a4ff1000f387139c39fdaf85707f65 = $(`<div id="html_42a4ff1000f387139c39fdaf85707f65" style="width: 100.0%; height: 100.0%;">Prague - nūr</div>`)[0];
+            popup_50d5dc91a057cf1515ab3ae3e3336af0.setContent(html_42a4ff1000f387139c39fdaf85707f65);
+        
+
+        marker_36e29c31e4e2c2610975e6111ae8939a.bindPopup(popup_50d5dc91a057cf1515ab3ae3e3336af0)
+        ;
+
+        
+    
+    
+            var marker_b39e63c7c7ecc8122d2e956b85b61e29 = L.marker(
+                [43.2965, 5.3698],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_de434b25a5b4d9eb46d8852fc98bf706 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b39e63c7c7ecc8122d2e956b85b61e29.setIcon(icon_de434b25a5b4d9eb46d8852fc98bf706);
+        
+    
+        var popup_fd7b9f0668af3bcde982a7b5ce00e10e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d5f2a39502de94187b207aaf4466235f = $(`<div id="html_d5f2a39502de94187b207aaf4466235f" style="width: 100.0%; height: 100.0%;">Marseille - L’Embobineuse</div>`)[0];
+            popup_fd7b9f0668af3bcde982a7b5ce00e10e.setContent(html_d5f2a39502de94187b207aaf4466235f);
+        
+
+        marker_b39e63c7c7ecc8122d2e956b85b61e29.bindPopup(popup_fd7b9f0668af3bcde982a7b5ce00e10e)
+        ;
+
+        
+    
+    
+            var marker_59cfb4efed040ed8d021758e2fb45eb1 = L.marker(
+                [43.6047, 1.4442],
+                {}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+    
+            var icon_81b89a090838b191d0ed8089e668c4a3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "music", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_59cfb4efed040ed8d021758e2fb45eb1.setIcon(icon_81b89a090838b191d0ed8089e668c4a3);
+        
+    
+        var popup_437de52cd7a6fd41067c74db0e6fff69 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d92d28909a482ee3a63aeb0dbe1cfeee = $(`<div id="html_d92d28909a482ee3a63aeb0dbe1cfeee" style="width: 100.0%; height: 100.0%;">Toulouse - Dada</div>`)[0];
+            popup_437de52cd7a6fd41067c74db0e6fff69.setContent(html_d92d28909a482ee3a63aeb0dbe1cfeee);
+        
+
+        marker_59cfb4efed040ed8d021758e2fb45eb1.bindPopup(popup_437de52cd7a6fd41067c74db0e6fff69)
+        ;
+
+        
+    
+    
+            var poly_line_aa9d139b87ee589826a2f86172b7a07b = L.polyline(
+                [[51.4654, -0.1154], [51.5452, -0.0471], [51.5472, -0.0485], [51.4552, -2.5963], [51.4492, -2.585], [50.8225, -0.1372], [51.3813, 1.3862], [53.7997, -1.5456], [53.487, -2.2756], [52.4418, -1.9284], [55.9496, -3.191], [52.3676, 4.9041], [52.525, 13.4125], [52.52, 13.405], [51.3397, 12.3731], [47.3769, 8.5417], [38.7169, -9.139], [41.374, 2.1287], [41.3851, 2.1734], [41.3902, 2.154], [50.8467, 4.3499], [50.8503, 4.3517], [50.0755, 14.4378], [43.2965, 5.3698], [43.6047, 1.4442]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_839f0b08d321230eddfec4d2892fd41e);
+        
+</script>
+</html>
